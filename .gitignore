@@ -1,0 +1,14 @@
+# Never commit data or private outputs
+data/
+*.csv
+*.tsv
+*.xlsx
+*.rds
+*.RData
+*.pdf
+*.docx
+.Rhistory
+.Rproj.user/
+__pycache__/
+.pytest_cache/
+.DS_Store
